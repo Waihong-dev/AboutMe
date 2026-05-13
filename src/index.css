@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050816;
+  color: white;
+}
+
+.hash-span {
+  margin-top: -100px;
+  padding-bottom: 100px;
+  display: block;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: #915eff; 
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7d4aff; 
+}
+
+/* Gradient utilities */
+.green-pink-gradient {
+  background: linear-gradient(90deg, #00cec9 0%, #e84393 100%);
+}
+
+.violet-gradient {
+  background: linear-gradient(90deg, #915eff 0%, #7d4aff 100%);
+}
+
+.black-gradient {
+  background: linear-gradient(144deg, #1a1a1a 0%, #090325 100%);
+}
+
+.bg-hero-pattern {
+  background-image: radial-gradient(circle at 50% 50%, rgba(145, 94, 255, 0.1) 0%, transparent 50%);
+}
+
+/* Text gradient utilities */
+.blue-text-gradient {
+  background: linear-gradient(90deg, #60a5fa 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.green-text-gradient {
+  background: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pink-text-gradient {
+  background: linear-gradient(90deg, #f472b6 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Line clamp utility */
+.line-clamp-6 {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+

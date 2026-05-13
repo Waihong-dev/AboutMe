@@ -1,0 +1,46 @@
+portfolio-yap/
+├── public/
+│   ├── RESUME_README.txt    # Replace with resume.pdf
+│   └── vite.svg             # Favicon
+├── src/
+│   ├── assets/
+│   │   └── README.md        # Assets documentation
+│   ├── components/
+│   │   ├── CanvasLoader.jsx # Loading component for 3D
+│   │   ├── Hero3D.jsx       # 3D animated hero scene
+│   │   ├── Navbar.jsx       # Navigation bar
+│   │   └── TechBadge.jsx    # Animated tech skill badges
+│   ├── constants/
+│   │   └── index.js         # All personal data & content
+│   ├── hoc/
+│   │   └── SectionWrapper.jsx # Higher-order component wrapper
+│   ├── pages/
+│   │   ├── About.jsx        # About section
+│   │   ├── Contact.jsx      # Contact form
+│   │   ├── Experience.jsx   # Work & education timeline
+│   │   ├── Hero.jsx         # Hero section
+│   │   ├── Projects.jsx     # Projects showcase
+│   │   └── Tech.jsx         # Tech stack display
+│   ├── utils/
+│   │   └── motion.js        # Framer Motion variants
+│   ├── App.jsx              # Main app component
+│   ├── index.css            # Global styles & Tailwind
+│   └── main.jsx             # React entry point
+├── .eslintrc.cjs            # ESLint configuration
+├── .gitignore               # Git ignore rules
+├── DEPLOYMENT.md            # Deployment guide
+├── index.html               # HTML template
+├── package.json             # Dependencies & scripts
+├── postcss.config.js        # PostCSS config
+├── QUICKSTART.md            # Quick start guide
+├── README.md                # Main documentation
+├── tailwind.config.js       # TailwindCSS configuration
+├── vercel.json              # Vercel deployment config
+└── vite.config.js           # Vite build configuration
+
+KEY FILES TO CUSTOMIZE:
+1. src/constants/index.js - All your personal information
+2. public/resume.pdf - Your resume (replace RESUME_README.txt)
+3. index.html - SEO meta tags
+4. tailwind.config.js - Color scheme customization
+
